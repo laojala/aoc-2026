@@ -1,0 +1,12 @@
+[tools]
+python = "latest"
+
+[tasks.new]
+description = "Create a day"
+usage = 'arg "<day>"'
+run = 'python -m helpers.new_day "$usage_day"'
+
+[tasks.day]
+description = "Run a day"
+usage = 'arg "<day>"'
+run = 'python -m "day${usage_day}.main"'
